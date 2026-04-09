@@ -1,0 +1,23 @@
+[tool.poetry]
+name = "hr-navigator-webapp-starter"
+version = "0.1.0"
+description = "Streamlit MVP for HR Navigator"
+authors = ["bosun <you@example.com>"]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.11"
+streamlit = "*"
+supabase = "*"
+python-dotenv = "*"
+plotly = "*"
+pandas = "*"
+pydantic = "*"
+requests = "*"
+openai = "*"
+openpyxl = "*"
+python-docx = "*"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
